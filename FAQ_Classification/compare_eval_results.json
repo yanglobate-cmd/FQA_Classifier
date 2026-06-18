@@ -1,0 +1,498 @@
+{
+  "original_task1_classifier": {
+    "total": 30,
+    "correct": 27,
+    "accuracy": 0.9,
+    "accuracy_percent": "90.00%",
+    "details": [
+      {
+        "id": 1,
+        "question": "我买的衣服想退掉，怎么操作",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 2,
+        "question": "快递到哪了，三天了还没到",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 3,
+        "question": "我忘记密码了，怎么找回",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 4,
+        "question": "这个耳机支持降噪吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 5,
+        "question": "你们客服态度太差了，我要投诉",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 6,
+        "question": "退款什么时候能到账",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 7,
+        "question": "包裹显示已签收但我没收到",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 8,
+        "question": "怎么修改绑定的手机号",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 9,
+        "question": "这款鞋有42码的吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 10,
+        "question": "商品质量有问题，我要举报",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 11,
+        "question": "七天无理由退货怎么退",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 12,
+        "question": "物流信息两天没更新了",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 13,
+        "question": "账号被冻结了，怎么回事",
+        "expected": "账号问题",
+        "predicted": "ERROR",
+        "correct": false,
+        "error": "Error code: 429 - {'error': {'message': 'You have exceeded your current request limit. For details, see: https://help.aliyun.com/zh/model-studio/error-code#rate-limit', 'type': 'limit_requests', 'param': None, 'code': 'limit_requests'}, 'request_id': 'bfc21679-dc32-961f-8db9-048cd05c2e1a'}"
+      },
+      {
+        "id": 14,
+        "question": "这个手机壳是硅胶的还是塑料的",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 15,
+        "question": "建议你们增加夜间配送选项",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 16,
+        "question": "退货邮费谁出",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 17,
+        "question": "快递能改派送地址吗",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 18,
+        "question": "我收到一条短信说异地登录了，是真的吗",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 19,
+        "question": "这个包是真皮的吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 20,
+        "question": "买了三天就坏了，什么破质量",
+        "expected": "投诉建议",
+        "predicted": "ERROR",
+        "correct": false,
+        "error": "Error code: 429 - {'error': {'message': 'You have exceeded your current request limit. For details, see: https://help.aliyun.com/zh/model-studio/error-code#rate-limit', 'type': 'limit_requests', 'param': None, 'code': 'limit_requests'}, 'request_id': '4dde2867-f574-9fd5-abf3-f3f2c95ad021'}"
+      },
+      {
+        "id": 21,
+        "question": "退款已经申请了但是快递还没寄回去，我可以先取消退货吗",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 22,
+        "question": "我的快递到了但放错快递柜了怎么办",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 23,
+        "question": "你们这个退货流程也太麻烦了吧，我都搞不懂怎么操作",
+        "expected": "投诉建议",
+        "predicted": "退款退货",
+        "correct": false,
+        "error": null
+      },
+      {
+        "id": 24,
+        "question": "我想问下这个退款的事顺便看看快递到没到",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 25,
+        "question": "东西寄错地址了，能帮我改一下",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 26,
+        "question": "我要退的这个订单里有两个商品，只退一个行不行",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 27,
+        "question": "这个充电宝能带上飞机吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 28,
+        "question": "嗯嗯好的谢谢",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 29,
+        "question": "？？？",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 30,
+        "question": "你好",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      }
+    ]
+  },
+  "improved_task1_classifier": {
+    "total": 30,
+    "correct": 30,
+    "accuracy": 1.0,
+    "accuracy_percent": "100.00%",
+    "details": [
+      {
+        "id": 1,
+        "question": "我买的衣服想退掉，怎么操作",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 2,
+        "question": "快递到哪了，三天了还没到",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 3,
+        "question": "我忘记密码了，怎么找回",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 4,
+        "question": "这个耳机支持降噪吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 5,
+        "question": "你们客服态度太差了，我要投诉",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 6,
+        "question": "退款什么时候能到账",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 7,
+        "question": "包裹显示已签收但我没收到",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 8,
+        "question": "怎么修改绑定的手机号",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 9,
+        "question": "这款鞋有42码的吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 10,
+        "question": "商品质量有问题，我要举报",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 11,
+        "question": "七天无理由退货怎么退",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 12,
+        "question": "物流信息两天没更新了",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 13,
+        "question": "账号被冻结了，怎么回事",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 14,
+        "question": "这个手机壳是硅胶的还是塑料的",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 15,
+        "question": "建议你们增加夜间配送选项",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 16,
+        "question": "退货邮费谁出",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 17,
+        "question": "快递能改派送地址吗",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 18,
+        "question": "我收到一条短信说异地登录了，是真的吗",
+        "expected": "账号问题",
+        "predicted": "账号问题",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 19,
+        "question": "这个包是真皮的吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 20,
+        "question": "买了三天就坏了，什么破质量",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 21,
+        "question": "退款已经申请了但是快递还没寄回去，我可以先取消退货吗",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 22,
+        "question": "我的快递到了但放错快递柜了怎么办",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 23,
+        "question": "你们这个退货流程也太麻烦了吧，我都搞不懂怎么操作",
+        "expected": "投诉建议",
+        "predicted": "投诉建议",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 24,
+        "question": "我想问下这个退款的事顺便看看快递到没到",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 25,
+        "question": "东西寄错地址了，能帮我改一下",
+        "expected": "物流查询",
+        "predicted": "物流查询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 26,
+        "question": "我要退的这个订单里有两个商品，只退一个行不行",
+        "expected": "退款退货",
+        "predicted": "退款退货",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 27,
+        "question": "这个充电宝能带上飞机吗",
+        "expected": "商品咨询",
+        "predicted": "商品咨询",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 28,
+        "question": "嗯嗯好的谢谢",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 29,
+        "question": "？？？",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      },
+      {
+        "id": 30,
+        "question": "你好",
+        "expected": "其他",
+        "predicted": "其他",
+        "correct": true,
+        "error": null
+      }
+    ]
+  }
+}
